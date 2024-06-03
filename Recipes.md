@@ -14,8 +14,8 @@
 ## Pure Essence - Rune Crafting
 ![arcane_pure_small](https://github.com/AverageAnime/RuneEssence/assets/150550990/9f8948b1-a644-4820-ac3f-f2fa289d8cc0)
 ![arcane_pure_medium](https://github.com/AverageAnime/RuneEssence/assets/150550990/2bbcb7b6-fb09-4f72-83b1-244d07ced8f9)
+![arcane_pure_talisman](https://github.com/AverageAnime/RuneEssence/assets/150550990/1da2ed9b-8549-430c-b04e-fccf30778fb1)
 
 ## Talisman - Rune Crafting
 ![blank_talisman](https://github.com/AverageAnime/RuneEssence/assets/150550990/b0627ac9-6c88-478d-ab84-164c01381ab6)
 ![arcane_talisman](https://github.com/AverageAnime/RuneEssence/assets/150550990/835b722a-8ad2-4f53-92c9-13a085767c6c)
-![arcane_pure_talisman](https://github.com/AverageAnime/RuneEssence/assets/150550990/1da2ed9b-8549-430c-b04e-fccf30778fb1)
